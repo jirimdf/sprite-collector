@@ -33,7 +33,7 @@ Nothing about you is sent anywhere else.
 
 The app is not code-signed yet, so Windows SmartScreen shows "Windows protected your PC". Click **More info** → **Run anyway**.
 
-An antivirus engine may still flag it. That is a false positive that are common for new, unsigned apps built with Python: the app is packed into one exe that unpacks itself at start, and that looks suspicious to automatic scanners. Version 1.0.0: 1 of 54 engines on VirusTotal (Bkav Pro), the rest find nothing.
+An antivirus engine may still flag it. That is a false positive, common for new, unsigned apps built with Python: the app is packed into one exe that unpacks itself at start, and that looks suspicious to automatic scanners. Version 1.0.0: 1 of 54 engines on VirusTotal (Bkav Pro), the rest find nothing.
 
 ## Can I get banned?
 

@@ -1,81 +1,52 @@
 {
- "version": 1,
- "updated": "2026-11-27T14:00:00Z",
- "week1_start": "2026-11-01",
+ "version": 2,
+ "updated": "2026-12-08T12:00:00Z",
+ "week1_start": "2026-12-05",
  "events": {
   "boost": {
    "weekly": {"name": "Mastery Monday", "weekday": 0, "hour_utc": 14, "hours": 24},
-   "windows": [
-    {"name": "Golden Week", "start": "2026-11-28T14:00:00Z", "end": "2026-12-05T14:00:00Z",
-     "note": "boost every day until 5 Dec",
-     "notify": "2× Sprite XP & Dust every day until 5 Dec."}
-   ],
+   "windows": [],
    "subs": [
-    "Normally **Mastery Monday**, {weekly}. Also more Sprite Chests and Wanted Posters on the island.",
-    "Golden Week: treasure in a chest **1 in 62 → 1 in 21**, more Sprite chests, all variants more often (Epic)"
+    "**Mastery Monday**, {weekly}: 2× Sprite XP, 2× Sprite Dust and more Sprite Chests.",
+    "Back since 7 Dec. Start time 14:00 UTC is the usual one, not confirmed by Epic"
    ]
   },
   "captain": {
-   "current": {"boss": "Oscar", "place": "The Tiger's Eye", "family": 15,
-               "text": "Drops Sir Oscar the Second. Gold variants added this week."},
-   "next": {"name": "The Final Hunt", "start": "2026-11-29T14:00:00Z"}
+   "label": "Sprite rotation",
+   "current": {"title": "Water · Ghost · Peeky Peely", "sub": "Returning sprites in chests now", "family": 10,
+               "text": "Returning sprites gain Sprite XP 10% faster. They rotate in and out; check the in-game calendar."},
+   "next": {"name": "Air, Seven, Aura, Zero Point", "start": "2026-12-12T14:00:00Z"}
   },
   "treasure": {
-   "windows": [
-    {"start": "2026-11-28T19:00:00Z", "end": "2026-11-28T21:00:00Z"},
-    {"start": "2026-11-29T02:00:00Z", "end": "2026-11-29T04:00:00Z"}
-   ],
-   "text": "Gold Outfits 15×, vehicles and decals 10×, Pirate Shop Access 1.5×. No sprite boost this time.",
-   "warn": "Times expected, not confirmed by Epic"
+   "label": "Special hours",
+   "windows": [],
+   "text": "No sprite boost announced besides Mastery Monday. Winterfest 17 Dec – 7 Jan is a leak, not confirmed.",
+   "warn": ""
   },
   "season": {
-   "end": "2026-12-05T14:00:00Z",
-   "text": "end-of-chapter live event. Unextracted sprites and mastery after that: unknown.",
-   "sub": "Strongbox deadline 5 Dec"
+   "end": "2027-03-04T14:00:00Z",
+   "text": "end date from the mastery track, not confirmed by Epic.",
+   "sub": "Mastery track ends 4 Mar"
   }
  },
  "daily": [
-  {"text": "20,000 XP token", "note": "1,000 Dust"},
-  {"text": "Portable Extractor", "note": "2,500 Dust"},
-  {"text": "Extract one sprite", "note": "Dust +500"}
+  {"text": "Extract one sprite", "note": "Sprite Dust"}
  ],
  "mastery": {
-  "total": 40,
+  "total": 36,
   "parts": [
-   {"range": "1–7", "tiers": [
-    {"n": 1, "name": "Golden Fireworks", "img": "rw_fw.webp", "q": "×3"},
-    {"n": 2, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
-    {"n": 3, "name": "Season XP", "img": "rw_xpu.webp", "q": "40K"},
-    {"n": 4, "name": "Portable Extractor", "img": "rw_ext.webp", "q": "×3"},
-    {"n": 5, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
-    {"n": 6, "name": "Extraction Accelerator", "img": "rw_acc.webp", "q": "×5"},
-    {"n": 7, "name": "Sprite Mastery Strongbox", "img": "rw_box.webp"}
-   ]},
-   {"range": "8–12", "tiers": [
-    {"n": 8, "name": "Portable Extractor", "img": "rw_ext.webp", "q": "×3"},
-    {"n": 9, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
-    {"n": 10, "name": "Sprite Locator", "img": "rw_loc.webp", "q": "×2"},
-    {"n": 11, "name": "Season XP", "img": "rw_xpu.webp", "q": "40K"},
-    {"n": 12, "name": "Lucky Locator", "img": "rw_lucky.webp", "q": "×1"}
-   ]},
-   {"range": "13–18", "tiers": [
-    {"n": 13, "name": "Golden Fireworks", "img": "rw_fw.webp", "q": "×3"},
-    {"n": 14, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
-    {"n": 15, "name": "Sprite Locator", "img": "rw_loc.webp", "q": "×2"},
-    {"n": 16, "name": "Season XP", "img": "rw_xpu.webp", "q": "40K"},
-    {"n": 18, "name": "Silver Strongbox style", "img": "rw_box2.webp"}
-   ]},
-   {"range": "20–40", "tiers": [
-    {"n": 20, "name": "Season XP", "img": "rw_xpu.webp", "q": "80K"},
-    {"n": 25, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "20,000"},
-    {"n": 30, "name": "Lucky Locator", "img": "rw_lucky.webp", "q": "×1"},
-    {"n": 35, "name": "Scorchin' Strongbox style", "img": "rw_box3.webp"},
-    {"n": 40, "name": "Navigator's Nosedive", "img": "rw_umb.webp", "goal": true}
+   {"range": "1–6", "tiers": [
+    {"n": 1, "name": "Port-A-Crate", "q": "×2"},
+    {"n": 2, "name": "Season XP", "img": "rw_xpu.webp", "q": "40K"},
+    {"n": 3, "name": "Infinite Anchor", "q": "×1"},
+    {"n": 4, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
+    {"n": 5, "name": "Sprite Locator", "img": "rw_loc.webp", "q": "×2"},
+    {"n": 6, "name": "Sprite Throne back bling", "goal": true}
    ]}
   ],
-  "note": "All 4 parts are live (last one 21 Nov). All 21 rewards checked against in-game screenshots (27 Nov).",
-  "warn": "",
-  "after": "Deadline 5 Dec."
+  "note": "First page is live. Later pages (Carat and Stone styles) unlock during the season.",
+  "warn": "36 rewards in total per one source, not confirmed.",
+  "after": "Track ends 4 Mar."
  },
  "tips_sub": "Sprite XP goes to the sprite you have equipped",
  "tips": [
@@ -83,74 +54,76 @@
    {"title": "Level faster · Sprite XP",
     "rows": [["Eliminate a player", "200"], ["Knock a player", "100"], ["Extract a sprite", "100+"],
              ["Open any container", "75"], ["Assist", "75"], ["Bot lobbies", "~¼", "mut"]],
-    "note": "Level 5 = **4,250 XP** ≈ 22 eliminations or 57 containers. Half that during a 2× boost.",
-    "src": {"text": "timesaver.gg · Fortnite Wiki values", "url": "https://timesaver.gg/blog/fortnite-sprites-explained-all-sprites-best-mastery-chapter-7-season-4"}},
-   {"title": "Where to look · Wanted Posters (126)",
-    "bars": [
-     {"items": [["Cursed Cavern", 20], ["Fortune's Fort", 13], ["Loguetown", 12], ["Arlong Park", 10], ["Lantern Landing", 10]]},
-     {"title": "Buried Sprite Chests (45)", "items": [["Giant's Battlefield", 7], ["Cursed Cavern", 6], ["Plunder Port", 5]]}
+    "note": "Level 5 = **4,250 XP**. Half that during Mastery Monday. Values from last season, not rechecked.",
+    "src": {"text": "Fortnite Wiki", "url": "https://fortnite.weirdgloop.org/w/Sprites"}},
+   {"title": "Where to look",
+    "list": [
+     "**Sprite Chests** and normal chests: all 10 new sprites.",
+     "**Infinite Vault Sprite Chests**: the Infinite variants.",
+     "**Nox Out of Time**: Out of Time live event (5 Dec); now only by trading.",
+     "Returning sprites (Water, Ghost, Peeky Peely) come from chests while they are in rotation."
     ],
-    "src": {"text": "ofzenandcomputing.com", "url": "https://www.ofzenandcomputing.com/", "extra": "Giant's Battlefield is the forest south of Lantern Landing"}},
+    "src": {"text": "gamerant.com", "url": "https://gamerant.com/fortnite-infinite-all-sprites-checklist-how-to-get-sprite-locations/"}},
    {"title": "Keep it · extraction",
     "list": [
-     "A sprite counts only after you **extract** it. Die first and it is gone; a mastered one drops back to level 1.",
-     "**8 extraction sites**: Plunder Port, The Chest ↔ Loot Lagoon, Lantern Landing ↔ Windmill Village, Lantern Landing ↔ Cursed Cavern, Fortune's Plunder ↔ The $.$. Rocky.",
-     "Play the pipe organ, wait for the crate, deposit. A deposit is final.",
-     "**Victory Royale** extracts too. **Portable Extractor**: 1 per day from the Sprite Dust station."
+     "A sprite counts only after you **extract** it at level 5. Die or leave first and it drops back to level 1.",
+     "Extract at an **Extraction Site**, with a **Portable Extractor** or a **Port-A-Crate** (calls a crate anywhere).",
+     "A **Victory Royale** extracts the equipped sprite too."
     ],
-    "src": {"text": "games.gg · timesaver.gg · beebom", "url": "https://games.gg/fortnite/guides/all-extraction-site-locations-in-fortnite-treasure-hunters/"}}
+    "src": {"text": "gamerant.com · Fortnite Wiki", "url": "https://gamerant.com/fortnite-infinite-all-sprites-checklist-how-to-get-sprite-locations/"}}
   ]},
   {"cols": "1fr 1fr 1fr", "panels": [
    {"title": "Sprite Dust",
     "list": [
-     "Earned by extracting (from 500, more for rarity and level) and from mastery rewards (5,000 at 2, 5, 9 and 14; 20,000 at 25).",
-     "Spend at the station next to extraction: **20,000 XP** once a day, Portable Extractor **2,500**."
-    ]},
-   {"title": "Find rare ones",
-    "list": [
-     "**Lucky Locator** always leads to a sprite you don't have yet.",
-     "**Sweet Dreams** and **Zee** come from a Lucky Locator once every other sprite is in your collection (extracted, not mastered). !!player reports!!",
-     "**Ruby Sprite Chest** (red) is always a Fortune variant.",
-     "Players drop the sprite they carry: hunt carriers late game.",
-     "Normal chests have the worst odds; don't count on them."
+     "Extracting at level 5 pays **700** (rare), **980** (epic), **1,260** (legendary), **1,680** (mythic).",
+     "Spend it at the station next to an Extraction Site, e.g. to summon a lost sprite: Nox 100, rare 1,250, epic 1,500, legendary 1,750, Fin 2,000.",
+     "A mastered sprite costs half to summon."
     ]},
    {"title": "Good picks",
     "list": [
-     "**Exmarks** or **Wayfinder** while hunting: shows posters, maps, sprites.",
-     "**Any Fortune** sprite for chest runs: reveals nearby chests.",
-     "**Re-Pete** for fights, **Chester** as all-rounder.",
-     "Mastery 7 = **Sprite Mastery Strongbox** back bling."
+     "**Specks**: the other sprites you carry get part of your Sprite XP.",
+     "**Nox**: shorter cooldowns. **Stitchup**: stronger healing.",
+     "**Fin**: eliminate Infinites to max it and auto-extract."
+    ]},
+   {"title": "Mastery track",
+    "list": [
+     "Every mastered variant counts once.",
+     "Mastery 6 = **Sprite Throne** back bling.",
+     "Mastery 3 = **Infinite Anchor** (keeps your run once)."
     ]}
   ]}
  ],
- "dense_spot": {"name": "Giant's Battlefield", "chests": 7},
- "buried": {"Giant's Battlefield": 7, "Cursed Cavern": 6, "Plunder Port": 5},
+ "default_hint": "Open **Sprite Chests** and chests, level it to 5, then **extract** it.",
+ "variants": {
+  "infinite": {"hint": "Only from **Infinite Vault Sprite Chests**. Level it to 5 and extract."},
+  "outoftime": {"hint": "Out of Time live event reward (5 Dec). Now only by **trading** with another player.", "warn": "No longer drops"},
+  "candy": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"},
+  "galaxy": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"},
+  "gold": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"},
+  "holofoil": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"},
+  "gem": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"},
+  "quack": {"hint": "Returning variant. Open chests while the sprite is in rotation.", "warn": "Source not confirmed"}
+ },
  "sprites": [
-  {"ability": "Marks eliminations on the map; radius grows per level", "fortune": "Plunder Port"},
-  {"ability": "Faster reloads; chance reloading refunds ammo", "fortune": "Arlong Park"},
-  {"ability": "Less sprint stamina drain in water; \"Slap\" at max level", "fortune": "Rubber Resort"},
-  {"ability": "Reveals nearby sprites; more items from Buried Chests", "fortune": "The Chest"},
-  {"ability": "Chance of extra chest loot; negates fall damage", "fortune": "Loot Lagoon"},
-  {"ability": "Restores health over time in water", "fortune": "Loguetown"},
-  {"ability": "Reveals Treasure Maps and Wanted Posters; spawns a map at max level", "fortune": "Windmill Village"},
-  {"ability": "Jumping into a fishing hole fishes it", "fortune": "Busy Bay"},
-  {"ability": "Healing smoke bomb at low health"},
-  {"ability": "Shockwave on landing knocks enemies back", "boss": "A$AP Rocky", "place": "The $.$. Rocky Yacht"},
-  {"ability": "Chug Splash when you restore shields", "boss": "Lil Uzi Vert", "place": "Lil' Uzi's Stronghold"},
-  {"ability": "Opening chests grants pickaxe and movement speed", "fortune": "Cursed Cavern"},
-  {"ability": "Friendship Bubble when emoting with others", "boss": "Hatsune Miku", "kind": "NPC", "place": "Friendship Villa"},
-  {"ability": "Extra resources on pickup, shared with teammates", "boss": "Buggy", "place": "Buggy's Beachhead"},
-  {"ability": "Random item per level; explodes with Mythic loot at max level", "only": "Lucky Locator", "warn": "Only after all other sprites are collected"},
-  {"ability": "More pickaxe damage; speed boost when shield breaks", "boss": "Oscar", "place": "The Tiger's Eye"},
-  {"ability": "Regenerating Zero Point dash charges", "only": "Lucky Locator", "warn": "Only after all other sprites are collected"}
+  {"ability": "Shorter cooldowns and recharge times; more per level", "where": ["Sprite Chests", "Out of Time event"], "group": "new"},
+  {"ability": "Other sprites you carry get part of your Sprite XP", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "All healing heals more; more per level", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Vehicles get extra health and burn fuel slower", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Nearby allies share your healing items", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Shield Bubble Jr. when your shield breaks", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Containers can give food; food heals more", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Ammo on level up; ammo per elimination at max", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "Cloak after crouching for a few seconds", "where": ["Sprite Chests"], "group": "new"},
+  {"ability": "As an Infinite at max level: 2 Infinite items", "where": ["Sprite Chests"], "group": "new", "hint": "Open **Sprite Chests**. Eliminating other Infinites levels it to max and extracts it."},
+  {"ability": "Restores shield in water for you and nearby squadmates", "where": ["Chests", "In rotation"], "group": "returning"},
+  {"ability": "Cloak for a while after reloading", "where": ["Chests", "In rotation"], "group": "returning"},
+  {"ability": "Pings nearby players with rare sprites; marks you too", "where": ["Chests", "In rotation"], "group": "returning"}
  ],
  "sources": [
-  {"name": "timesaver.gg", "url": "https://timesaver.gg/blog/fortnite-sprite-events"},
-  {"name": "fntimers.com", "url": "https://fntimers.com/mastery-monday"},
-  {"name": "games.gg", "url": "https://games.gg/fortnite/guides/fortnite-how-to-get-sprite-mastery-strongbox/"},
-  {"name": "beebom.com", "url": "https://beebom.com/what-does-mastering-a-sprite-do-in-fortnite/"},
-  {"name": "gamer.org", "url": "https://www.gamer.org/fortnite-treasure-hunters-how-to-find-mythic-sprites/"},
-  {"name": "gamerant.com", "url": "https://gamerant.com/fortnite-treasure-hunters-weekly-schedule-new-sprites/"},
-  {"name": "ofzenandcomputing.com", "url": "https://www.ofzenandcomputing.com/"}
+  {"name": "Fortnite Wiki", "url": "https://fortnite.weirdgloop.org/w/Sprites"},
+  {"name": "gamerant.com", "url": "https://gamerant.com/fortnite-infinite-all-sprites-checklist-how-to-get-sprite-locations/"},
+  {"name": "theclick.gg", "url": "https://theclick.gg/fortnite-infinite-sprite-mastery-rewards/"},
+  {"name": "theclick.gg", "url": "https://theclick.gg/fortnite-mastery-monday-december-7/"},
+  {"name": "spritechecklist.org", "url": "https://spritechecklist.org/new-sprites/"}
  ]
 }

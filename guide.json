@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-09T10:00:00Z",
+ "updated": "2026-12-09T11:00:00Z",
  "week1_start": "2026-12-05",
  "events": {
   "boost": {
@@ -36,12 +36,12 @@
   "total": 12,
   "parts": [
    {"range": "1–6", "tiers": [
-    {"n": 1, "name": "Port-A-Crate", "q": "×2"},
+    {"n": 1, "name": "Port-A-Crate", "img": "rw_pac.webp", "q": "×2"},
     {"n": 2, "name": "Season XP", "img": "rw_xpu.webp", "q": "40K"},
-    {"n": 3, "name": "Infinite Anchor", "q": "×1"},
+    {"n": 3, "name": "Infinite Anchor", "img": "rw_anchor.webp", "q": "×1"},
     {"n": 4, "name": "Sprite Dust", "img": "rw_dust.webp", "q": "5,000"},
     {"n": 5, "name": "Sprite Locator", "img": "rw_loc.webp", "q": "×2"},
-    {"n": 6, "name": "Sprite Throne back bling", "goal": true}
+    {"n": 6, "name": "Sprite Throne back bling", "img": "rw_throne.webp", "goal": true}
    ]}
   ],
   "note": "Part 1 (1–6) is live. **Part 2 (7–12) unlocks around 18 Dec**. Later rewards include a sprite umbrella and a crystal style of the Sprite Throne.",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-08T12:00:00Z",
+ "updated": "2026-12-09T10:00:00Z",
  "week1_start": "2026-12-05",
  "events": {
   "boost": {
@@ -33,7 +33,7 @@
   {"text": "Extract one sprite", "note": "Sprite Dust"}
  ],
  "mastery": {
-  "total": 36,
+  "total": 12,
   "parts": [
    {"range": "1–6", "tiers": [
     {"n": 1, "name": "Port-A-Crate", "q": "×2"},
@@ -44,8 +44,8 @@
     {"n": 6, "name": "Sprite Throne back bling", "goal": true}
    ]}
   ],
-  "note": "First page is live. Later pages (Carat and Stone styles) unlock during the season.",
-  "warn": "36 rewards in total per one source, not confirmed.",
+  "note": "Part 1 (1–6) is live. **Part 2 (7–12) unlocks around 18 Dec**. Later rewards include a sprite umbrella and a crystal style of the Sprite Throne.",
+  "warn": "",
   "after": "Track ends 4 Mar."
  },
  "tips_sub": "Sprite XP goes to the sprite you have equipped",

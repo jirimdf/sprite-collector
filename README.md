@@ -2,6 +2,8 @@
 
 Tracker for the Fortnite Infinite Season 1 sprites. Shows which sprites you have mastered, a small strip over the game, and a guide with events, mastery rewards and tips.
 
+**Current season:** Fortnite Infinite Season 1 · 38 sprites in 13 families (10 new sprites with Infinite variants, Nox Out of Time, returning Water, Ghost and Peeky Peely). Last season's mastery does not carry over.
+
 ![In-game overlay](docs/overlay.png)
 
 ## Download
